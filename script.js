@@ -46,7 +46,7 @@ right.addEventListener("click", () => {
     box.style.left = `${x}px`;
 })
 
-up.addEventListener("ArrowUp", () => {
+up.addEventListener("click", () => {
     y += 10;
     box.style.bottom = `${y}px`;
 })
